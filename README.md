@@ -7,7 +7,7 @@ Generate tailored motivation letters using AI with continuous learning from feed
 ### Prerequisites
 
 - [Claude Code CLI](https://docs.anthropic.com/claude-code) installed
-- This repository cloned locally
+- This repository cloned locally 
 
 ### Run
 
