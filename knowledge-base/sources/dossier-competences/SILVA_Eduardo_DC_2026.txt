@@ -1,0 +1,473 @@
+================================================================================
+                    DOSSIER DE COMPETENCES - SILVA EDUARDO                            
+================================================================================
+
+
+================================================================================
+SECTION 1 : PAGE DE PRESENTATION (Première page)
+================================================================================
+
+TITRE DU DOSSIER:
+-----------------
+Dossier de compétences
+Ingénieur Systèmes Embarqués
+
+
+RESUME PROFESSIONNEL:
+---------------------
+Ingénieur Systèmes Embarqués avec 17 ans d'expérience en développement logiciel embarqué, cybersécurité automobile et management technique. Expertise dans les secteurs automobile (Continental, Delphi), télécom (Ericsson) et IoT. Double compétence technique et managériale : leadership d'équipes internationales (90 collaborateurs, 4 pays) et développement C/C++ embarqué. Fondateur d'une startup IA/Cloud pour l'ingénierie des systèmes embarqués.
+
+
+================================================================================
+SECTION 2 : COMPETENCES & OUTILS (Tableau)
+================================================================================
+
+COMPETENCES METIER:
+- Gestion de projet (PMI)
+- Leadership technique
+- Product Owner
+- Cybersécurité automobile
+- Coordination internationale
+- Relation client
+- Reporting stratégique
+
+COMPETENCES TECHNIQUES:
+- Développement logiciel embarqué
+- Architecture systèmes
+- Intégration systèmes
+- Tests & validation
+- Développement IA/Cloud
+- AUTOSAR
+
+LANGAGES DE PROGRAMMATION:
+- C/C++ (niveau avancé)
+- Python
+- C#/.NET
+- SQL
+- Assembly
+- Shell/Linux
+
+MICROCONTROLEURS:
+- Renesas (16/32 bits)
+- Texas Instruments DSP
+- NXP
+- Microchip PIC (16/32)
+- ARM
+- Freescale
+
+PROTOCOLES & BUS:
+- CAN
+- LIN
+- SPI
+- I2C
+- BLE (Bluetooth Low Energy)
+- NFC
+- ISO7816-3/4
+
+OUTILS D'INGENIERIE:
+- CANoe
+- INCA
+- Matlab
+- Simulink
+- Solidworks
+- Eclipse
+- IAR
+- Code Composer
+
+OUTILS DE GESTION:
+- Jira
+- Doors
+- Git
+- MS Project
+- ClearCase
+- Confluence
+- Jenkins
+
+METHODOLOGIES:
+- Agile/SAFe
+- SPICE/A-SPICE
+- AUTOSAR
+- Cycle-V
+- ISO 9001
+- PMI
+
+CYBERSECURITE:
+- HSM (Hardware Security Module)
+- AES
+- ECC
+- ECDSA
+- ECDH
+- SHA
+- eSE (Embedded Secure Element)
+
+
+================================================================================
+SECTION 3 : SAVOIR-ETRE
+================================================================================
+
+- Leadership et capacité à fédérer des équipes internationales
+- Adaptabilité et expérience multiculturelle (Brésil, Canada, France)
+- Rigueur et orientation qualité
+- Communication client et reporting stratégique
+- Esprit entrepreneurial et innovation
+- Proactif et orienté résultats
+
+
+================================================================================
+SECTION 4 : LANGUES
+================================================================================
+
+Portugais    : Natif
+Français     : Courant
+Anglais      : Courant
+Espagnol     : Intermédiaire
+
+
+================================================================================
+SECTION 5 : DIPLOMES
+================================================================================
+
+2011-2012    Post-graduation en Gestion de Projet PMI
+             Senac, São Paulo, Brésil
+
+2002-2007    Master en Ingénierie Mécatronique
+             Universidade de Brasília (UNB), Brésil
+
+
+================================================================================
+SECTION 6 : FORMATIONS / CERTIFICATIONS
+================================================================================
+
+2018    Formation Cybersécurité (40h)              Altran, France
+2011    Formation .Net Software Development (84h)  Microsoft, Brésil
+
+
+================================================================================
+SECTION 7 : EXPERIENCES PROFESSIONNELLES
+================================================================================
+
+--------------------------------------------------------------------------------
+EXPERIENCE 1 : GUAECA
+--------------------------------------------------------------------------------
+Durée           : 2024 – Présent
+Société         : Guaeca
+Secteur         : IA / Cloud / Systèmes Embarqués
+Poste           : Fondateur & CTO
+
+Titre & Objectifs de la mission:
+Création d'une startup pour accélérer le développement des systèmes embarqués dans les industries réglementées grâce à des outils d'ingénierie basés sur l'IA et le Cloud.
+
+Activités réalisées:
+• Conception et développement from scratch d'une plateforme IA de gestion des exigences, basée sur des architectures RAG et un framework agentique propriétaire
+• Mise en œuvre d'une chaîne d'analyse automatisée : exigences → code → tests → documentation
+• Développement d'algorithmes de détection d'incohérences entre spécifications et implémentation, en amont des bugs logiciel
+• Définition d'une architecture Cloud-native déployée sur GCP, avec option on-premise adaptée aux environnements réglementés
+• Participation au programme d'incubation Nubbo
+• Discussions pilotes avec des constructeurs automobiles (OEM) et des équipementiers de rang 1 (Tier1)
+• Pilotage complet du go-to-market : définition produit, roadmap technique, ventes et relations investisseurs
+
+Environnement technique & outils:
+Python, LLM, RAG, GCP, Architecture Cloud-native, API REST
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 2 : CONTINENTAL CORPORATION - RESPONSABLE TECHNIQUE
+--------------------------------------------------------------------------------
+Durée           : 2022 – 03/2024
+Société         : Continental Corporation
+Secteur         : Automobile
+Poste           : Responsable Technique Logiciel
+
+Titre & Objectifs de la mission:
+Responsable de l'ingénierie des logiciels embarqués en conformité avec les attentes de performance et de qualité des clients pour le projet Body and Control Module auprès de deux grands constructeurs automobiles.
+
+Activités réalisées:
+• Leadership technique de 90 collaborateurs répartis dans 4 pays
+• Coaching et orientation de 8 Product Owners
+• Coordination des priorités et des plannings avec les clients au quotidien/hebdomadaire
+• Garant des objectifs en termes de périmètre, délais et qualité
+• Gestion de la communication stratégique (top management interne, relation client)
+• Reporting régulier auprès des comités de pilotage
+
+Environnement technique & outils:
+Jira, Confluence, MS Project, Agile/SAFe, A-SPICE
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 3 : CONTINENTAL CORPORATION - PRODUCT OWNER CYBERSECURITE
+--------------------------------------------------------------------------------
+Durée           : 2020 – 2021
+Société         : Continental Corporation
+Secteur         : Automobile / Cybersécurité
+Poste           : Product Owner Cybersécurité
+
+Titre & Objectifs de la mission:
+Responsable des fonctions logicielles en cybersécurité pour les projets Smart Access (accès et démarrage du véhicule avec un smartphone) dans un environnement international (Allemagne, Chine, Singapour, Japon).
+
+Activités réalisées:
+• Planification et suivi des activités pour l'équipe (4 à 8 personnes) : méthodes Agile/SAFe
+• Interface technique avec l'équipe projet pour les discussions techniques et le reporting d'avancement
+• Développement de l'élément sécurisé embarqué (eSE, AES, ECC, ECDSA, ECDH, cryptos SHAx)
+• Garantie de la conformité des processus qualité
+• Coordination avec les équipes internationales (Allemagne, Chine, Singapour, Japon)
+
+Environnement technique & outils:
+C, Agile/SAFe, HSM, Cryptographie (AES, ECC, ECDSA, ECDH), BLE, NFC, Jira
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 4 : CONTINENTAL CORPORATION / AKKA TECHNOLOGIES - INGENIEUR CYBERSECURITE
+--------------------------------------------------------------------------------
+Durée           : 05/2017 – 2019
+Société         : Continental Corporation (via Akka Technologies)
+Secteur         : Automobile / Cybersécurité
+Poste           : Ingénieur Logiciel Embarqué Cybersécurité
+
+Titre & Objectifs de la mission:
+Développement de composants logiciels sécurisés pour le projet CoSmA (Continental Smart Access) : solution pour l'ouverture et le démarrage du véhicule avec une clef virtuelle numérique via smartphone.
+
+Activités réalisées:
+• Développement du composant SW sécurité responsable des fonctions gateway et firewall du produit
+• Création d'outils en C# pour l'analyse et la validation de communication via bus SPI
+• Implémentation du protocole de communication ISO7816-3 et ISO7816-4 pour la communication avec l'HSM (Hardware Security Module)
+• Tests d'intégration du projet complet (Cloud + smartphone + CoSmA)
+• Support à l'équipe d'intégration de la solution de sécurité dans l'usine de production
+• Intégration de la plateforme Continental BLE dans le projet Honda
+
+Résultats:
+• Mise en œuvre de nouvelles technologies : BLE et NFC
+• Mise en œuvre des protocoles de communication sécurisée et des algorithmes de cybersécurité
+• Acquisition de connaissance des normes de communication : ISO7816-3 et ISO7816-4
+• Projet mené au sein d'une équipe pluridisciplinaire et internationale
+
+Environnement technique & outils:
+C, C#, CANoe, PTC-IMS, Jira, Doors, Eclipse, Renesas 32bits, SPICE, Cycle-V
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 5 : DELPHI AUTOMOTIVE SYSTEMS
+--------------------------------------------------------------------------------
+Durée           : 06/2016 – 02/2017
+Société         : DELPHI Automotive Systems
+Secteur         : Automobile
+Poste           : Spécialiste Firmware / Ingénieur Logiciel
+
+Titre & Objectifs de la mission:
+Développement de composants firmware, tests d'intégration et unitaires, coordination de processus et documentation technique SPICE pour des unités de chauffage de véhicule suivant les normes AUTOSAR.
+
+Activités réalisées:
+• Revue de la documentation technique et de la traçabilité des documents sur logiciel DOORs afin d'assurer la conformité aux normes A-SPICE
+• Participation aux réunions de coordination avec l'équipe de qualité au Mexique
+• Management des processus agiles avec l'outil JIRA et organisation de la traçabilité du firmware avec l'outil Plastic SCM
+• Développement de tests unitaires avec Google Test
+• Analyse des données de mesure sur INCA-LIN
+• Automatisation des tests d'intégration sur la plateforme CANoe
+• Résolution des bugs et optimisation des pilotes et services du firmware
+• Développement de pilotes périphériques et couche d'abstraction matérielle pour prototype relais bi-carburant (CAN)
+
+Résultats:
+• Organisation de la documentation et de la traçabilité permettant la certification A-SPICE
+• Produit approuvé par le client
+
+Environnement technique & outils:
+C, CANoe, INCA, Jira, Doors, IAR, Plastic SCM, Eclipse, AUTOSAR, SPICE, Agile, Cycle-V, Renesas 16bits, CAN, LIN
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 6 : DELTALIFE
+--------------------------------------------------------------------------------
+Durée           : 10/2015 – 03/2016
+Société         : Deltalife
+Secteur         : Vétérinaire / Médical
+Poste           : Consultant Ingénierie R&D
+
+Titre & Objectifs de la mission:
+Développement d'un capteur capnographe qui mesure la quantité de CO2 dans l'air expiré par les animaux de taille petite et moyenne.
+
+Activités réalisées:
+• Gestion du projet et réunion de suivi hebdomadaire avec le DG de l'entreprise
+• Dessin mécanique 3D du capteur sous SolidWorks pour la fabrication en imprimante 3D
+• Dessin du circuit électrique du capteur
+• Codage en langage C pour un microcontrôleur MSP430
+• Optimisation du filtre numérique sous Matlab
+• Test et validation du capteur à l'aide des produits de la concurrence
+• Documentation technique du capteur et du processus de calibration
+
+Résultats:
+• Projet réalisé avec succès
+
+Environnement technique & outils:
+C, Solidworks, Code Composer, Matlab, TI MSP430, PMI
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 7 : ERICSSON
+--------------------------------------------------------------------------------
+Durée           : 01/2015 – 09/2015
+Société         : Ericsson
+Secteur         : Télécom
+Poste           : Développeur Spécialiste C/C++
+
+Titre & Objectifs de la mission:
+Développement de modules afin d'élargir la gamme de services du système de facturation BSCS (Billing and Charging System) d'Ericsson.
+
+Activités réalisées:
+• Développement de modules et fonctions en langages C/C++/SQL
+• Développement de tests unitaires avec Google Test
+• Développement de tests d'intégration avec Shell scripts
+• Révision de la documentation et des manuels élaborés par l'équipe dédiée
+• Travail en équipe multidisciplinaire et internationale avec les méthodes agiles
+• 45 jours de formation intensive sur les systèmes BSCS à Francfort, Allemagne
+
+Résultats:
+• Les modules développés ont été acceptés par les architectes du système
+
+Environnement technique & outils:
+C/C++, SQL, XML, Makefile, Shell Scripts, Linux, Git, Jenkins, IBM Clearcase, Netbeans, Agile, Scrum
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 8 : POWELL INDUSTRIES
+--------------------------------------------------------------------------------
+Durée           : 01/2013 – 11/2013
+Société         : Powell Inc.
+Secteur         : Électronique industrielle
+Lieu            : Vancouver, Canada
+Poste           : Ingénieur Firmware et Logiciel Embarqué
+
+Titre & Objectifs de la mission:
+Développement d'outils de production et optimisation d'un capteur photo-luminescent breveté pour contrôle de température en temps réel.
+
+Activités réalisées:
+Projet BriteSpot:
+• Développement d'outils et de logiciel pour l'automatisation des tests post-production
+• Développement d'un logiciel sous C# pour l'intégration d'équipements tiers et l'automatisation du processus de calibration des capteurs
+• Optimisation et validation du firmware
+• Création des manuels internes pour la fabrication et la calibration des capteurs
+
+Projet OnBoard Racking:
+• Spécification de composants électroniques et des capteurs
+• Développement du firmware
+• Tests et validation du produit
+• Documentation technique des produits
+
+Résultats:
+• Diminution de 50% du temps de calibration
+• Augmentation de la capacité de production de 400% (calibration de 24 capteurs au lieu de 6)
+• Approbation du firmware sur les tests de sécurité de la UL
+• Produits lancés sur le marché
+
+Environnement technique & outils:
+C, C#, IAR, Visual Studio, PIC 16bits
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 9 : CM COMANDOS
+--------------------------------------------------------------------------------
+Durée           : 05/2010 – 07/2012
+Société         : CM Comandos
+Secteur         : Électronique de puissance
+Lieu            : São Paulo, Brésil
+Poste           : Ingénieur Développeur
+
+Titre & Objectifs de la mission:
+R&D pour systèmes ininterrompus et hautement fiables (UPS et stabilisateurs de tension).
+
+Activités réalisées:
+Projet Sistema Supervisório:
+• Implémentation du système de supervision en C#.Net pour l'acquisition de données, la détection automatique des erreurs et l'actualisation du firmware
+
+Projet Estabilizador Perfection SP:
+• Développement du firmware pour DSP en temps réel
+• Développement du système d'actualisation du firmware, des registres et l'interface de communication
+• Supervision de l'équipe de tests et de validation du produit
+• Documentation technique du produit et révision du manuel d'utilisation
+
+Activités transverses:
+• Responsable du laboratoire de tests d'ingénierie
+• Création d'outils pour automatiser et monitorer les tests réalisés par le laboratoire de qualité
+• Optimisation et correction des erreurs de firmware
+• Support technique aux différentes équipes d'assistance technique
+
+Résultats:
+• Amélioration de l'efficacité des employés responsables de la maintenance
+• Résolution des problèmes d'actualisation du firmware grâce à l'automatisation
+• Produit lancé sur le marché
+
+Environnement technique & outils:
+C, Assembly, C#, Visual Studio, IAR, DSP Texas Instruments, DSP Freescale, ISO9001
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 10 : IHOUSE
+--------------------------------------------------------------------------------
+Durée           : 08/2007 – 11/2009
+Société         : iHouse
+Secteur         : Domotique / IoT
+Lieu            : São Paulo, Brésil
+Poste           : Ingénieur Électronique
+
+Titre & Objectifs de la mission:
+R&D pour des dispositifs de domotique sur réseau CAN.
+
+Activités réalisées:
+Projet Touchdoor:
+• R&D d'un dispositif multimédia biométrique pour contrôle d'accès
+• Configuration et initialisation du BSP (Board Support Packages) pour le kit de développement Freescale i.mx27 ARM926 PDK
+• Configuration sous Linux Debian pour cross-compilation et debug sous Linux Embarqué
+• Compréhension et simplification du schéma électrique du PDK pour créer un premier prototype PCB
+• Compilation du pilote de l'entreprise propriétaire de la technologie de capteur biométrique
+
+Projet Mallette commerciale:
+• Interface avec l'entreprise de développement mécanique de la mallette
+• Interface avec l'équipe externe de développement du simulateur
+• Création d'un logiciel sous C/C++ pour réaliser l'interface de communication entre le simulateur et le pilote RS232/CAN des produits
+• Adaptation du firmware des produits pour garantir l'interaction avec le simulateur
+
+Projet Boiler:
+• Développement d'un dispositif pour contrôler le chauffage de l'eau utilisant les techniques de PID
+• Spécification du circuit électrique et électronique du dispositif
+• Codage du firmware ainsi que les filtres numériques et les contrôleurs PID
+• Tests et validation du produit sur la chaîne CAN du showroom
+
+Activités transverses:
+• Optimisation et correction des erreurs du firmware
+• Support technique aux équipes d'assistance technique
+
+Résultats:
+• 3 mallettes fabriquées et utilisées par les vendeurs
+• Dispositifs livrés conformément aux critères
+
+Environnement technique & outils:
+C, C++, Linux Embarqué, Makefile, MPLab, Borland C++, CodeWarrior, Matlab, Freescale ARM926, PIC16, PIC32, CAN, RS232
+
+
+--------------------------------------------------------------------------------
+EXPERIENCE 11 : ZTECNOLOGIA
+--------------------------------------------------------------------------------
+Durée           : 02/2006 – 02/2007
+Société         : Ztecnologia
+Secteur         : Télécom / Sécurité
+Lieu            : Brasília, Brésil
+Poste           : Stagiaire Ingénieur Électronique
+
+Titre & Objectifs de la mission:
+Développement d'un système d'exploitation privé sur processeur DSP pour un téléphone mobile crypté.
+
+Activités réalisées:
+• Développement des modules du système temps réel propriétaire : noyau, gestion mémoire
+• Implémentation de la communication à travers des commandes AT avec la puce GSM
+• Développement de l'interface graphique
+• Développement de l'interface avec le clavier
+• Communication avec le DSP responsable pour la cryptographie
+
+Résultats:
+• Livraison de la version beta 1
+
+Environnement technique & outils:
+C, IAR, DSP Texas Instruments
+
+
+================================================================================
+                              FIN DU DOCUMENT
+================================================================================

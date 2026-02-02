@@ -1,0 +1,231 @@
+
+Founder
+Founder
+Guaeca · PermanentGuaeca · Permanent
+Apr 2024 - Present · 1 yr 11 mosApr 2024 to Present · 1 yr 11 mos
+Toulouse, Occitanie, France · HybridToulouse, Occitanie, France · Hybrid
+Founded Guaeca to accelerate embedded systems development in regulated industries.
+
+Built from scratch:
+- AI platform for requirements management (RAG + custom agentic framework)
+- Automated analysis pipeline: requirements → code → tests → documentation
+- Detection algorithms that identify inconsistencies before they become bugs
+- Cloud-native architecture deployed on GCP with on-premise option
+
+Business milestones:
+- Nubbo Incubator program
+- Pilot discussions with automotive OEMs and Tier-1s
+- Full go-to-market: product, sales, investor relations
+Founded Guaeca to accelerate embedded systems development in regulated industries. Built from scratch: - AI platform for requirements management (RAG + custom agentic framework) - Automated analysis pipeline: requirements → code → tests → documentation - Detection algorithms that identify inconsistencies before they become bugs - Cloud-native architecture deployed on GCP with on-premise option Business milestones: - Nubbo Incubator program - Pilot discussions with automotive OEMs and Tier-1s - Full go-to-market: product, sales, investor relations
+Skills: AI Agents · Retrieval-Augmented Generation (RAG) · Embedded Systems · Cloud Computing · Artificial Intelligence (AI) · CEO · Problem Solving · Traceability
+Skills: AI Agents · Retrieval-Augmented Generation (RAG) · Embedded Systems · Cloud Computing · Artificial Intelligence (AI) · CEO · Problem Solving · Traceability
+Fectoriz logo
+CTO
+CTO
+Fectoriz · Permanent Part-timeFectoriz · Permanent Part-time
+Nov 2025 - Dec 2025 · 2 mosNov 2025 to Dec 2025 · 2 mos
+Toulouse · On-siteToulouse · On-site
+This role originated from a technical challenge undertaken between two major milestones at Guaeca: how quickly could I ( supported by my AI agents ) build a full SaaS platform to enhance Business Intelligence for accounting firms?
+
+In less than one month, we:
+• developed both the backend and the frontend web application
+• deployed the entire infrastructure on a French sovereign cloud
+• ensured full GDPR compliance, data security, and privacy
+This role originated from a technical challenge undertaken between two major milestones at Guaeca: how quickly could I ( supported by my AI agents ) build a full SaaS platform to enhance Business Intelligence for accounting firms? In less than one month, we: • developed both the backend and the frontend web application • deployed the entire infrastructure on a French sovereign cloud • ensured full GDPR compliance, data security, and privacy
+Skills: Artificial Intelligence (AI) · AI Agents · Full-Stack Development · Cloud Applications
+Skills: Artificial Intelligence (AI) · AI Agents · Full-Stack Development · Cloud Applications
+Continental logo
+Continental
+Continental
+Permanent · 6 yrs 10 mosPermanent · 6 yrs 10 mos
+Software Technical Project Leader (SWTPL)
+Software Technical Project Leader (SWTPL)
+Feb 2022 - Feb 2024 · 2 yrs 1 moFeb 2022 to Feb 2024 · 2 yrs 1 mo
+Toulouse, Occitanie, FranceToulouse, Occitanie, France
+- Technical Software leadership of international teams ( 100 engineers) including guidance and coaching of product owners
+- Coordinating priorities and schedules with customers to achieve the project goals in terms of scope, timing and quality.
+- Contact person for customers and internal project managers
+- Presentation of work results to the customer and internal steering committees
+- Technical Software leadership of international teams ( 100 engineers) including guidance and coaching of product owners - Coordinating priorities and schedules with customers to achieve the project goals in terms of scope, timing and quality. - Contact person for customers and internal project managers - Presentation of work results to the customer and internal steering committees
+Skills: Product Management · Embedded Systems · Tech Lead · Automotive · Automotive Safety · Leadership · Project Management · Problem Solving · Traceability
+Skills: Product Management · Embedded Systems · Tech Lead · Automotive · Automotive Safety · Leadership · Project Management · Problem Solving · Traceability
+
+what-is-bcm.webpwhat-is-bcm.webp
+Product Owner for Embedded cybersecurity 
+Product Owner for Embedded cybersecurity 
+Jan 2020 - Feb 2022 · 2 yrs 2 mosJan 2020 to Feb 2022 · 2 yrs 2 mos
+Toulouse, Occitanie, FranceToulouse, Occitanie, France
+Product Owner leading the activity of embedded software engineering for cybersecurity functions on Smart Access projects (Access & Start of a vehicle with a smartphone) in an international environment (Germany, China, Singapore) on customer projects and generic platform project:
+
+• Embedded Secure Element development (eSE and AES, ECDSA, PKI, SHAx cryptos)
+• Planning and follow-up of the activities for the team (4 to 8 people): Agile/SAFe methods
+• Assurance of the quality process compliance
+Product Owner leading the activity of embedded software engineering for cybersecurity functions on Smart Access projects (Access & Start of a vehicle with a smartphone) in an international environment (Germany, China, Singapore) on customer projects and generic platform project: • Embedded Secure Element development (eSE and AES, ECDSA, PKI, SHAx cryptos) • Planning and follow-up of the activities for the team (4 to 8 people): Agile/SAFe methods • Assurance of the quality process compliance
+Skills: Embedded Systems · Automotive · Product Owner · Cybersecurity · Leadership · Bootloader
+Skills: Embedded Systems · Automotive · Product Owner · Cybersecurity · Leadership · Bootloader
+
+continental_pp_cosma.webpcontinental_pp_cosma.webp
+
+COSMA.webpCOSMA.webp
+Engineer for embedded cybersecurity
+Engineer for embedded cybersecurity
+May 2017 - Jan 2020 · 2 yrs 9 mosMay 2017 to Jan 2020 · 2 yrs 9 mos
+Toulouse Area, France · On-siteToulouse Area, France · On-site
+CoSmA (Continental Smartphone Based Access) project provides convenient and secure keyless vehicle access and start authorization. 
+
+- Development of the cybersecurity software module acting as gateway and firewall.
+- Implementation of the following communication protocols: ISO7816-3 and ISO7816-4
+- Design and development of the secure production system for cryptographic keys, including generation, provisioning, and exchange between the cloud infrastructure and microcontrollers during manufacturing
+- System Integration tests:
+ -- Virtual keys management from the Cloud until the HSM(Hardware security module)
+ -- Multiple Smartphone connections with the product via BLE and NFC technlogies
+ -- Multi Smartphone authentication using cryptographics protcols
+
+
+- Cybersecurity training: 40h
+CoSmA (Continental Smartphone Based Access) project provides convenient and secure keyless vehicle access and start authorization. - Development of the cybersecurity software module acting as gateway and firewall. - Implementation of the following communication protocols: ISO7816-3 and ISO7816-4 - Design and development of the secure production system for cryptographic keys, including generation, provisioning, and exchange between the cloud infrastructure and microcontrollers during manufacturing - System Integration tests: -- Virtual keys management from the Cloud until the HSM(Hardware security module) -- Multiple Smartphone connections with the product via BLE and NFC technlogies -- Multi Smartphone authentication using cryptographics protcols - Cybersecurity training: 40h
+Skills: Embedded Software · Automotive · Cybersecurity · Bluetooth · Bootloader
+Skills: Embedded Software · Automotive · Cybersecurity · Bluetooth · Bootloader
+
+1bbed982-continental-cosma-la-clef-virtuelle-de-la-honda-e.jpeg1bbed982-continental-cosma-la-clef-virtuelle-de-la-honda-e.jpeg
+Akka Technologies logo
+Ingénieur d'etudes
+Ingénieur d'etudes
+Akka TechnologiesAkka Technologies
+May 2017 - Dec 2019 · 2 yrs 8 mosMay 2017 to Dec 2019 · 2 yrs 8 mos
+Toulouse Area, FranceToulouse Area, France
+Work at the customer site: Continental Automotive - Toulouse
+Work at the customer site: Continental Automotive - Toulouse
+Skills: Embedded Systems · Automotive · Databases · Problem Solving · Traceability
+Skills: Embedded Systems · Automotive · Databases · Problem Solving · Traceability
+Delphi logo
+Engineer Firmware Specialist
+Engineer Firmware Specialist
+DelphiDelphi
+Jun 2016 - Feb 2017 · 9 mosJun 2016 to Feb 2017 · 9 mos
+Jambeiro, SPJambeiro, SP
+Project II - Heated Injector Control Module
+
+• Optmization and bug fixing of the firmware after the development/analysis of the unitary and integration tests.
+• Stimulation, Diagnostics and Simulation of the product through CANoe 
+• Process management and technical documentation improvements to comply with the A-SPICE standard.
+
+
+Project I - Heated Injector Control Module prototype
+
+• Development of peripheral driver layer, hardware abstraction layer and complex device drivers to interact with a software application developped by another BU ( Powertrain) following the AutoSAR architecture to a vehicle manufacturer validates the concept.
+
+
+Keywords : CAN – LIN – SPICE – AutoSAR – CANOE – INCA – RENESAS – Jira – Doors – Clearcase – IAR – GTest
+Project II - Heated Injector Control Module • Optmization and bug fixing of the firmware after the development/analysis of the unitary and integration tests. • Stimulation, Diagnostics and Simulation of the product through CANoe • Process management and technical documentation improvements to comply with the A-SPICE standard. Project I - Heated Injector Control Module prototype • Development of peripheral driver layer, hardware abstraction layer and complex device drivers to interact with a software application developped by another BU ( Powertrain) following the AutoSAR architecture to a vehicle manufacturer validates the concept. Keywords : CAN – LIN – SPICE – AutoSAR – CANOE – INCA – RENESAS – Jira – Doors – Clearcase – IAR – GTest
+Skills: Embedded Systems · Problem Solving · Automotive Engineering · AUTOSAR
+Skills: Embedded Systems · Problem Solving · Automotive Engineering · AUTOSAR
+
+Aptiv (Delphi) Heated Fuel InjectorAptiv (Delphi) Heated Fuel Injector
+Ericsson logo
+C/C++ Development Specialist
+C/C++ Development Specialist
+EricssonEricsson
+Jan 2015 - Oct 2015 · 10 mosJan 2015 to Oct 2015 · 10 mos
+São José dos Campos Area, BrazilSão José dos Campos Area, Brazil
+• Development of modules and functions for BSCS (Billing Support and Customer Systems) in a multidisciplinary agile team.
+• Development of shell scripts for unitary and integration tests 
+• Estimation cost (man-hours) to ensure deliveries deadlines
+• 45 days fast track training in business and customer care solutions for telecoms at Ericsson Center, Germany
+• Development of modules and functions for BSCS (Billing Support and Customer Systems) in a multidisciplinary agile team. • Development of shell scripts for unitary and integration tests • Estimation cost (man-hours) to ensure deliveries deadlines • 45 days fast track training in business and customer care solutions for telecoms at Ericsson Center, Germany 
+Skills: Embedded Systems · Databases
+Skills: Embedded Systems · Databases
+Powell logo
+Embedded Firmware and Software Engineer
+Embedded Firmware and Software Engineer
+Powell IndustriesPowell Industries
+Jan 2013 - Sep 2013 · 9 mosJan 2013 to Sep 2013 · 9 mos
+Greater Vancouver Metropolitan AreaGreater Vancouver Metropolitan Area
+• Responsible for test and development of a new algorithm to calculate the temperature of photo luminescent sensor which splice into an existing product line of a large US-based company.
+• Development of production tooling and in-house test equipment reducing 8 times the calibration period through a user-friendly GUI and integration of third-parties devices. 
+• Optimization of MSP microcontrollers firmware for current products
+• Technical documentation
+• Responsible for test and development of a new algorithm to calculate the temperature of photo luminescent sensor which splice into an existing product line of a large US-based company. • Development of production tooling and in-house test equipment reducing 8 times the calibration period through a user-friendly GUI and integration of third-parties devices. • Optimization of MSP microcontrollers firmware for current products • Technical documentation 
+Skills: Embedded Systems · Leadership · Problem Solving
+Skills: Embedded Systems · Leadership · Problem Solving
+
+5kv Circuit Breaker5kv Circuit Breaker
+
+On-board rackingOn-board racking
+PowlVac® switchgear is now available with an integral
+electric racking feature, known as OnBoard RackingTM.
+This feature allows for the circuit breaker to move from
+the connected to disconnected position and from
+disconnected to connected position without the manual
+attachment of a portable device or without an operator
+having to visit the equipment in any way. This remote
+control option is ideal for unmanned stationsPowlVac® switchgear is now available with an integral electric racking feature, known as OnBoard RackingTM. This feature allows for the circuit breaker to move from the connected to disconnected position and from disconnected to connected position without the manual attachment of a portable device or without an operator having to visit the equipment in any way. This remote control option is ideal for unmanned stations
+CM Comandos Lineares logo
+Development Engineer
+Development Engineer
+CM Comandos LinearesCM Comandos Lineares
+May 2010 - Jun 2012 · 2 yrs 2 mosMay 2010 to Jun 2012 · 2 yrs 2 mos
+Greater São Paulo AreaGreater São Paulo Area
+• Responsible to lead the engineering test laboratory
+• Development of DSP firmware for non-stop and high reliable systems ( UPS and Stabilizers)
+• Development of C#.Net GUI to control and debug UPS assisting technical support teams
+• Project documentation 
+• Responsible to lead the engineering test laboratory • Development of DSP firmware for non-stop and high reliable systems ( UPS and Stabilizers) • Development of C#.Net GUI to control and debug UPS assisting technical support teams • Project documentation 
+Skills: Embedded Systems · Leadership · Software Development · Engineering · Engineering Process
+Skills: Embedded Systems · Leadership · Software Development · Engineering · Engineering Process
+
+Stabilizer PerfectionStabilizer Perfection
+
+Nobreak ( UPS) DominiNobreak ( UPS) Domini
+iHouse Tecnologia logo
+R&D Engineer
+R&D Engineer
+iHouse TecnologiaiHouse Tecnologia
+Aug 2007 - Oct 2009 · 2 yrs 3 mosAug 2007 to Oct 2009 · 2 yrs 3 mos
+Greater São Paulo AreaGreater São Paulo Area
+• Pesquisa e desenvolvimento de projetos eletrônicos para automação residencial e náutica de alto luxo, como banheiras e chuveiros inteligentes, além de controle de acesso biométrico e paineis multimídia.
+• Criação de rotinas de testes para validação dos produtos dos fornecedores
+• Otimização de produtos já existentes.
+• Firmwares para PIC, AVR e ARM além de software para plataformas linux embarcado e windows CE.
+• Pesquisa e desenvolvimento de projetos eletrônicos para automação residencial e náutica de alto luxo, como banheiras e chuveiros inteligentes, além de controle de acesso biométrico e paineis multimídia. • Criação de rotinas de testes para validação dos produtos dos fornecedores • Otimização de produtos já existentes. • Firmwares para PIC, AVR e ARM além de software para plataformas linux embarcado e windows CE.
+Skills: Embedded Systems · Problem Solving · CAN bus
+Skills: Embedded Systems · Problem Solving · CAN bus
+
+iHouse ProductsiHouse Products
+
+iHouse smartHydroiHouse smartHydro
+Z Tecnologia logo
+Trainee
+Trainee
+Z TecnologiaZ Tecnologia
+Mar 2006 - Feb 2007 · 1 yrMar 2006 to Feb 2007 · 1 yr
+Brasília Area, BrazilBrasília Area, Brazil
+• Internship based in a development of a cryptographic mobile phone.
+• Internship based in a development of a cryptographic mobile phone.
+Skills: Embedded Systems
+Skills: Embedded Systems
+Mecajun - Mecatrônica Júnior de Brasília
+Mecajun - Mecatrônica Júnior de Brasília
+Mecajun - Mecatrônica Júnior de Brasília
+2 yrs2 yrs
+Brasília Area, BrazilBrasília Area, Brazil
+Conselheiro Administrativo
+Conselheiro Administrativo
+Jan 2006 - Dec 2006 · 1 yrJan 2006 to Dec 2006 · 1 yr
+Fiscalização e orientação ao Diretor-Presidente e demais diretorias da empresa.
+Fiscalização e orientação ao Diretor-Presidente e demais diretorias da empresa.
+Skills: Embedded Systems
+Skills: Embedded Systems
+Diretor de Projetos Internos
+Diretor de Projetos Internos
+Jan 2005 - Dec 2005 · 1 yrJan 2005 to Dec 2005 · 1 yr
+Busca e relacionamento com patrocinadores
+Divulgação interna das atividades da empresa
+Seleção de membros para as equipes de competição.
+
+
+- Coordenador das equipes de competição
+- Membro da equipe UnBots - guerra de robôs
+- Membro da equipe DROIDS - desafio inteligente de robôs
+Busca e relacionamento com patrocinadores Divulgação interna das atividades da empresa Seleção de membros para as equipes de competição. - Coordenador das equipes de competição - Membro da equipe UnBots - guerra de robôs - Membro da equipe DROIDS - desafio inteligente de robôs
+Skills: Embedded Systems

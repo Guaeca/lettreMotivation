@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(dir \"c:\\\\gitEduardo\\\\lettreMotivation\\\\.claude\\\\skills\"\" /s /b)"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "Letter storage schema for motivation letters",
+  "template": {
+    "id": "unique-id-timestamp",
+    "created_at": "ISO date",
+    "updated_at": "ISO date",
+    "status": "draft | reviewing | final | sent | rejected | accepted",
+
+    "job_offer": {
+      "company": "",
+      "position": "",
+      "location": "",
+      "job_url": "",
+      "raw_description": "",
+      "key_requirements": [],
+      "company_values": [],
+      "deadline": null
+    },
+
+    "analysis": {
+      "matched_skills": [],
+      "matched_experience": [],
+      "gaps_identified": [],
+      "unique_value_proposition": "",
+      "keywords_to_include": []
+    },
+
+    "versions": [
+      {
+        "version": 1,
+        "timestamp": "ISO date",
+        "content": "The motivation letter text...",
+        "word_count": 0,
+        "feedback": null
+      }
+    ],
+
+    "final_version": {
+      "content": "",
+      "sent_date": null,
+      "method": "email | portal | other"
+    },
+
+    "outcome": {
+      "response_received": false,
+      "response_date": null,
+      "result": "pending | interview | rejected | offer",
+      "notes": ""
+    },
+
+    "learnings": {
+      "what_worked": [],
+      "what_to_improve": [],
+      "eduardo_feedback": ""
+    }
+  }
+}

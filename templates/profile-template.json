@@ -1,0 +1,67 @@
+{
+  "profile": {
+    "name": "",
+    "current_role": "",
+    "years_experience": 0,
+    "location": "",
+    "languages": [],
+    "data_source": "extracted-data.json"
+  },
+
+  "unique_value_propositions": [],
+
+  "key_achievements_to_highlight": [],
+
+  "writing_style": {
+    "tone": "Professionnel mais authentique, direct sans être arrogant",
+    "language_preference": "French by default, English if job offer is in English",
+    "preferred_structure": [
+      "1. Hook - accroche personnalisée",
+      "2. Pourquoi ce poste - motivation sincère",
+      "3. Ce que j'apporte - valeur ajoutée concrète",
+      "4. Fit culturel - alignement avec l'entreprise",
+      "5. Closing - appel à l'action"
+    ],
+    "dos": [
+      "Utiliser des chiffres et métriques concrètes",
+      "Montrer une vraie connaissance de l'entreprise",
+      "Adapter le ton au secteur",
+      "Faire des liens explicites entre mon expérience et leurs besoins"
+    ],
+    "donts": [
+      "Phrases génériques type 'Je me permets de vous contacter...'",
+      "Répéter le CV mot pour mot",
+      "Être trop humble ou trop arrogant",
+      "Utiliser des superlatifs non justifiés"
+    ],
+    "favorite_phrases": [],
+    "avoid_phrases": [
+      "Je me permets de...",
+      "Je suis convaincu que...",
+      "N'hésitez pas à me contacter..."
+    ],
+    "word_count_target": "250-400 mots"
+  },
+
+  "positioning_by_role_type": {
+    "example_role_type": {
+      "angle": "Describe the positioning angle for this type of role",
+      "highlight": ["Key strength 1", "Key strength 2", "Key strength 3"]
+    }
+  },
+
+  "feedback_patterns": {
+    "what_worked_well": [],
+    "areas_to_improve": [],
+    "recurring_themes": []
+  },
+
+  "metadata": {
+    "last_updated": "",
+    "letters_generated": 0,
+    "letters_reviewed": 0,
+    "source_files": []
+  },
+
+  "changelog": []
+}

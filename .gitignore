@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*.swo
+
+# Node (if needed later)
+node_modules/
+
+# Sensitive data - uncomment if you want to keep letters private
+# letters/

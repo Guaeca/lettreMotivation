@@ -1,0 +1,85 @@
+Eduardo Silva
+ 
+                              03/08/1984 – 41 ans
+                              ☎ 06 58 08 39 82 
+                              ✉ eduardosilvafrance@gmail.com 
+         
+      Portugais: Natif           Anglais: Courant         Français: Courant         Espagnol: Intermédiaire
+
+
+
+17 ans d’expérience
+Expérience de vie et de travail à l’étranger
+Membre/Manager/Leader d’équipe pluridisciplinaire et agile
+Responsable, analytique, adaptable et proactif
+
+FORMATION_____________________________________________________________
+
+Post-graduation en Gestion de Projet PMI, São Paulo, Brésil	                                                     2011-2012
+Master en Ingénierie Mécatronique,, UNB, Brasília, Brésil                                                                      2002-2007
+
+
+EXPÉRIENCE PROFESSIONNELLE________________________________________________
+Fondateur @ Guaeca, Toulouse, France                                                                                           2024 – Présent
+Création de Guaeca afin d’accélérer le développement des systèmes embarqués dans les industries réglementées grâce à des outils d’ingénierie basés sur l’IA et le Cloud.
+Conception et développement from scratch d’une plateforme IA de gestion des exigences, basée sur des architectures RAG et un framework agentique propriétaire
+Mise en œuvre d’une chaîne d’analyse automatisée : exigences → code → tests → documentation
+Développement d’algorithmes de détection d’incohérences entre spécifications et implémentation, en amont des bugs logiciel
+Définition d’une architecture Cloud-native déployée sur GCP, avec option on-premise adaptée aux environnements réglementés
+Participation au programme d’incubation Nubbo
+Discussions pilotes avec des constructeurs automobiles (OEM) et des équipementiers de rang 1 (Tier1)
+Pilotage complet du go-to-market : définition produit, roadmap technique, ventes et relations investisseurs
+  
+
+
+
+Responsable Technique Logiciel @ Continental Corporation, Toulouse, France                           2022 - 03/24
+Responsable de l’ingénierie des logiciels embarqués en conformité avec les attentes de performance et de qualité des clients pour le projet Body and Control Module auprès de deux grands constructeurs automobiles :
+Leadership technique de 90 collaborateurs répartis dans 4 pays
+Coaching et orientation de 8 Product Owners
+Coordination des priorités et des plannings avec les clients au quotidien/hebdomadaire
+Garant des objectifs en termes de périmètre, délais et qualité
+Gestion de la communication stratégique (top management interne, relation client)
+Reporting régulier auprès des comités de pilotage
+
+Product Owner en Cybersécurité @ Continental Corporation, Toulouse, France                         2020 – 2021
+ Responsable des fonctions logicielles en cybersécurité pour les projets Smart Access (accès et démarrage du véhicule avec un smartphone) dans un environnement international (Allemagne, Chine, Singapour, Japon) :
+Planification et suivi des activités pour l’équipe (4 à 8 personnes) : méthodes Agile/SAFe
+Interface technique avec l’équipe projet pour les discussions techniques et le reporting d’avancement
+Développement de l’élément sécurisé embarqué (eSE, AES, ECC, ECDSA, ECDH, cryptos SHAx)
+Garantie de la conformité des processus qualité
+
+Ingénieur Logiciel Embarqué en Cybersécurité @ Continental Corporation, Toulouse, France 2017 - 2019 
+(au nom d’Akka Technologies, Toulouse)
+Développement de composants logiciels sécurisés (passerelle + pare-feu) : cycle en V
+Création d’outils en C# pour valider et diagnostiquer les données d’un analyseur SPI
+Implémentation des protocoles ISO7816-3 et ISO7816-4 pour une communication sécurisée avec le HSM
+
+Ingénieur Logiciel @ DELPHI Automotive Systems, Jambeiro, Brésil                                                 2016 - 2017
+Développement de composants firmware, tests d’intégration et unitaires, coordination de processus et documentation technique SPICE pour des unités de chauffage de véhicule suivant les normes AUTOSAR.
+Développement de pilotes périphériques et couche d’abstraction matérielle pour un prototype de relais à semi-conducteurs bi-carburant communiquant sur le réseau CAN.
+
+Consultant R&D @ Deltalife, São José dos Campos, Brésil                                                                  2015 - 2016
+Développement d’un capnographe pour le marché vétérinaire (spécifications, gestion de projet, dessins 3D, conception de circuits, codage et tests).
+
+Spécialiste en Développement C/C++ @ Ericsson, São José dos Campos, Brésil                                         2015
+Développement de modules et fonctions C++/SQL pour BSCS (Billing Support and Customer Systems).
+Développement de scripts shell Linux pour tests unitaires et intégration.
+
+Ingénieur Firmware et Logiciel Embarqué @ Powell Inc., Vancouver, Canada                                            2013
+Tests et optimisation de code pour un capteur photo-luminescent breveté.
+Développement d’outils de production et d’équipements de test réduisant de 8 fois la durée de calibration grâce à une interface utilisateur conviviale.
+
+Ingénieur Développement @ CM Comandos, São Paulo, Brésil                                                         2010 - 2012
+Responsable du laboratoire d’essais en ingénierie.
+R&D pour systèmes ininterrompus et hautement fiables (UPS et stabilisateurs).
+Développement d’une interface de gestion en C#.Net pour la surveillance, le contrôle et la mise à jour logicielle d’UPS.
+
+Ingénieur Développement @ Ihouse, São Paulo, Brésil                                                                       2007 - 2009
+R&D pour des dispositifs de domotique sur réseau CAN.
+
+Stagiaire en Ingénierie Électronique @ Ztecnologia, Brasília, Brésil                                                              2006
+Développement d’un système d’exploitation privé sur processeur DSP pour un téléphone mobile crypté.
+                    
+CENTRES D’INTÉRÊT________________________________________________
+Football / Course à pied / Innovations high-tech / Barbecue / Marché boursier

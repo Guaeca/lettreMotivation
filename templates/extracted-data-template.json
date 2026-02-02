@@ -1,0 +1,81 @@
+{
+  "personal": {
+    "name": "",
+    "birth_date": "",
+    "age": null,
+    "phone": "",
+    "email": "",
+    "location": "",
+    "nationalities": [],
+    "work_countries": []
+  },
+
+  "languages": [
+    {
+      "language": "",
+      "level": ""
+    }
+  ],
+
+  "summary": {
+    "years_experience": 0,
+    "headline": "",
+    "key_differentiators": []
+  },
+
+  "education": [
+    {
+      "degree": "",
+      "institution": "",
+      "location": "",
+      "years": ""
+    }
+  ],
+
+  "certifications": [
+    {
+      "name": "",
+      "provider": "",
+      "year": null
+    }
+  ],
+
+  "skills": {
+    "technical": {
+      "programming_languages": [
+        {
+          "name": "",
+          "level": "",
+          "years": null,
+          "context": ""
+        }
+      ],
+      "frameworks": [],
+      "tools": [],
+      "methodologies": [],
+      "domains": []
+    },
+    "soft_skills": [],
+    "management": []
+  },
+
+  "experience": [
+    {
+      "id": 1,
+      "company": "",
+      "role": "",
+      "location": "",
+      "period": "",
+      "sector": "",
+      "summary": "",
+      "achievements": [],
+      "tech": []
+    }
+  ],
+
+  "quantified_achievements": [],
+
+  "sectors_expertise": [],
+
+  "interests": []
+}
